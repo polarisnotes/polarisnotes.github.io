@@ -60,7 +60,6 @@ footer ul:empty {
 /* Make the search bar span the full width of the sidebar */
 .sidebar.left :has(.search) {
   width: 100% !important;
-  flex-grow: 1 !important;
   align-self: stretch !important;
   justify-content: flex-start !important;
   margin-left: 0 !important;
