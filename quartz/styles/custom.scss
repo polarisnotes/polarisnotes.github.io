@@ -58,9 +58,12 @@ footer ul:empty {
 }
 
 /* Make the search bar span the full width of the sidebar */
-.sidebar.left > :has(.search) {
+.sidebar.left :has(.search) {
   width: 100% !important;
+  flex-grow: 1 !important;
+  align-self: stretch !important;
   justify-content: flex-start !important;
+  margin-left: 0 !important;
 }
 
 .sidebar.left .search {
@@ -105,10 +108,17 @@ footer ul:empty {
   color: var(--darkgray);
 }
 
-/* Stack the reader mode and theme buttons vertically */
+/* Stack the reader mode and theme buttons vertically, aligned left */
 .sidebar.left > :has(.readermode) {
   display: flex !important;
   flex-direction: column !important;
   align-items: flex-start !important;
+  align-self: flex-start !important;
+  margin-left: 0 !important;
   gap: 0.5rem;
+}
+
+.sidebar.left > :has(.readermode) > * {
+  align-self: flex-start !important;
+  margin-left: 0 !important;
 }
