@@ -122,14 +122,10 @@ footer ul:empty {
   margin-left: 0 !important;
 }
 
-/* Push the copyright down to the bottom of the screen on short pages,
-   in line with the theme icon */
+/* Copyright at the bottom of the screen, in line with the theme icon */
 @media (min-width: 800px) {
-  main.center {
-    min-height: calc(100vh - 10rem);
-  }
-
   footer {
+    align-self: end !important;
     margin-bottom: 2rem !important;
   }
 }
